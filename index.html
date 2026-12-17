@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Darla ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Gaegu:wght@700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-s="intro">
+<div id="sky" aria-hidden="true"></div>
+<button id="restart" class="hidden">↺ Restart</button>
+<main>
+  <section id="intro" class="screen active">
+    <h1>Hey Darlaaa ❤️</h1>
+    <p>Someone made a little something for you...</p>
+    <button class="btn" data-go="lily">Let's begin 🌷</button>
+    <small>A little birthday adventure by Rohit</small>
+  </section>
+
+  <section id="lily" class="screen">
+    <h2>The Lily Garden 🌷</h2>
+    <p>10 lilies are hiding in the leaves. Tap to find them all.</p>
+    <p class="count" id="lilyCount">0/10</p>
+    <p class="msg" id="lilyMsg" aria-live="polite">Look closely, Darla ✨</p>
+    <div id="garden" class="field"></div>
+    <div id="lilyDone" class="done hidden">
+      <p>Every flower is beautiful, but this little garden is yours ❤️</p>
+      <button class="btn" data-go="pizza">Next surprise →</button>
+    </div>
+  </section>
+
+  <section id="pizza" class="screen">
+    <h2>Okayyy enough flowers, let's get some pizza!! 🍕</h2>
+    <p>Tap a topping to sprinkle it, or drag it onto the pizza.</p>
+    <p class="count" id="pizzaCount">0/5 toppings</p>
+    <div id="pie"><div id="tops"></div></div>
+    <div id="tray"></div>
+    <p class="msg" id="pizzaMsg" aria-live="polite">Add at least 3 kinds, chef.</p>
+    <button class="btn" id="bake" disabled>My pizza is ready 🔥</button>
+    <button class="link" id="clear">Clear the pizza</button>
+    <div id="pizzaDone" class="done hidden">
+      <p>Chef Darla has officially entered the kitchen 😭🍕</p>
+      <button class="btn" data-go="rose">Ready for the final surprise?</button>
+    </div>
+  </section>
+
+  <section id="rose" class="screen">
+    <h2>A Garden of Roses 🌹</h2>
+    <p>Collect all 12 roses, one bloom at a time.</p>
+    <p class="count" id="roseCount">0/12</p>
+    <div id="roses" class="field"></div>
+    <div id="giftWrap" class="done hidden">
+      <p>One last little surprise, Darla ❤️</p>
+      <button id="gift" aria-label="Open the gift"><i class="lid"></i><i class="box"></i></button>
+      <small>Tap the gift</small>
+    </div>
+  </section>
+
+  <section id="letter" class="screen">
+    <article class="card" id="card"><div id="typed"></div></article>
+    <small id="skip">Tap the letter to show it all</small>
+    <div id="finale" class="hidden">
+      <h1>HAPPY BIRTHDAY DARLAAA ❤️</h1>
+      <p>Keep shining, keep being cool and keep being YOU.</p>
+      <div id="bouquet"></div>
+      <p class="sign">With love,<br>Rohit ❤️</p>
+      <button class="btn" id="again">Play the adventure again</button>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
